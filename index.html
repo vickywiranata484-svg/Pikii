@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pikii ✨ | Salatiga</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', 'Segoe UI', sans-serif; }
+    body { min-height: 100vh; display: flex; justify-content: center; align-items: center; background: #0a0a1a; overflow: hidden; position: relative; }
+    body::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 20% 30%, #ff00cc33, transparent 40%), radial-gradient(circle at 80% 70%, #00ffe133, transparent 40%), radial-gradient(circle at 50% 50%, #7b2ff733, transparent 50%); animation: bgMove 12s ease-in-out infinite alternate; z-index: 0; }
+    @keyframes bgMove { 0% { transform: scale(1) rotate(0deg); } 100% { transform: scale(1.2) rotate(10deg); } }
+    .stars { position: absolute; inset: 0; z-index: 1; background-image: radial-gradient(2px 2px at 20px 30px, #fff, transparent), radial-gradient(2px 2px at 200px 150px, #fff, transparent), radial-gradient(1px 1px at 400px 80px, #fff, transparent), radial-gradient(2px 2px at 550px 300px, #fff, transparent), radial-gradient(1px 1px at 100px 400px, #fff, transparent), radial-gradient(1px 1px at 700px 200px, #fff, transparent); background-size: 800px 500px; animation: twinkle 4s ease-in-out infinite; opacity: 0.6; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.9; } }
+    .card { position: relative; z-index: 2; background: rgba(255, 255, 255, 0.06); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 28px; padding: 40px 35px; text-align: center; width: 90%; max-width: 400px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 80px rgba(255, 0, 204, 0.15); animation: fadeUp 1s ease-out; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+    .profile-pic { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid rgba(255, 255, 255, 0.25); box-shadow: 0 0 25px rgba(255, 0, 204, 0.5); padding: 5px; margin-bottom: 20px; animation: pulseGlow 3s ease-in-out infinite; }
+    @keyframes pulseGlow { 0%, 100% { box-shadow: 0 0 25px rgba(255, 0, 204, 0.5); } 50% { box-shadow: 0 0 45px rgba(123, 47, 247, 0.8), 0 0 60px rgba(0, 255, 225, 0.4); } }
+    .name { font-family: 'Orbitron', sans-serif; font-size: 44px; font-weight: 900; background: linear-gradient(90deg, #ff00cc, #7b2ff7, #00ffe1, #ff00cc); background-size: 300% 300%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: gradientText 4s ease infinite; letter-spacing: 2px; margin-bottom: 6px; }
+    @keyframes gradientText { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .city-badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 16px; border-radius: 50px; background: linear-gradient(135deg, rgba(255, 0, 204, 0.2), rgba(123, 47, 247, 0.2)); border: 1px solid rgba(255, 0, 204, 0.4); color: #fff; font-size: 13px; font-weight: 600; letter-spacing: 1px; margin-bottom: 18px; box-shadow: 0 0 20px rgba(255, 0, 204, 0.3); }
+    .city-badge .pin { font-size: 14px; filter: drop-shadow(0 0 4px #ff00cc); }
+    .tagline { color: rgba(255, 255, 255, 0.7); font-size: 13px; margin-bottom: 28px; letter-spacing: 2px; text-transform: uppercase; }
+    .ig-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 30px; border-radius: 50px; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: #fff; font-weight: 600; font-size: 16px; text-decoration: none; box-shadow: 0 8px 25px rgba(220, 39, 67, 0.5); transition: all 0.3s ease; }
+    .ig-btn:hover { transform: translateY(-4px) scale(1.05); box-shadow: 0 12px 35px rgba(220, 39, 67, 0.8), 0 0 40px rgba(240, 148, 51, 0.6); }
+    .ig-icon { width: 24px; height: 24px; fill: white; }
+    .footer { margin-top: 22px; font-size: 12px; color: rgba(255, 255, 255, 0.4); letter-spacing: 1px; }
+    @media (max-width: 480px) { .card { padding: 32px 22px; } .name { font-size: 36px; } .profile-pic { width: 130px; height: 130px; } }
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="card">
+    <img src="https://i.imgur.com/6VBx3io.jpeg" alt="Foto pikii" class="profile-pic">
+    <h1 class="name">pikii</h1>
+    <div class="city-badge"><span class="pin">📍</span><span>SALATIGA</span></div>
+    <p class="tagline">✦ Welcome to my world ✦</p>
+    <a href="https://instagram.com/username_kamu" target="_blank" rel="noopener noreferrer" class="ig-btn">
+      <svg class="ig-icon" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+      Follow My Instagram
+    </a>
+    <p class="footer">© 2024 pikii • Salatiga 💜</p>
+  </div>
+</body>
+</html>
